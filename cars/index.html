@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morent</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">MORENT</div>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Search something here">
+                <i class="fa-solid fa-sliders"></i>
+
+            </div>
+            <div class="nav-icons">
+                <div class="icon-btn"> <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="icon-btn"> <i class="fa-solid fa-bell"></i>
+                </div>
+                <div class="icon-btn"> <i class="fa-solid fa-gear"></i>
+                </div>
+                <div class="avatar"> <i class="fa-solid fa-circle-user"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="comparison">
+        <div class="left-card">
+            <div class="card-content">
+                <h2>The Best Platform for Car Rental</h2>
+                <p>Ease of doing a car rental safely and reliably. Of course at a low price.</p>
+                <button class="btn-left">Rental Car</button>
+            </div>
+            <img src="carr.png" alt="car" class="img-car" width="400px">
+        </div>
+        <div class="right-card">
+            <div class="bg-circle"></div>
+            <div class="bg-circle2"></div>
+            <div class="card-content">
+                <h2>Easy way to rent a car at a low price</h2>
+                <p>Providing cheap car rental services and safe and comfortable facilities.</p>
+                <button class="btn-right">Rental Car</button>
+            </div>
+            <img src="carr.png" alt="car" class="img-car" width="400px">
+        </div>
+    </section>
+
+
+    <div class="booking-nav">
+        <div class="booking-sect">
+            <div class="booking-label">
+                <span class="dot-blue"><i class="fa-solid fa-circle"></i></span>
+                Pick - Up
+            </div>
+            <div class="booking-fields">
+                <div class="booking-field">
+                    <label>Locations</label>
+                    <select>
+                        <option>select your city</option>
+
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label>Date</label>
+                    <select>
+                        <option>select your date</option>
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label>Time</label>
+                    <select>
+                        <option>select your time</option>
+
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <button class="swap-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i></button>
+
+        <div class="booking-sect">
+            <div class="booking-label">
+                <span class="dot-blue"><i class="fa-solid fa-circle"></i></span>
+                Drop - Off
+            </div>
+            <div class="booking-fields">
+                <div class="booking-field">
+                    <label>Locations</label>
+                    <select>
+                        <option>select your city</option>
+
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label>Date</label>
+                    <select>
+                        <option>select your date</option>
+
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label>Time</label>
+                    <select>
+                        <option>select your time</option>
+
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-h">
+        <h3>Popular Car</h3>
+        <a class="view-all">View All</a>
+    </div>
+
+    <div class="cars-sect">
+        <div class="car-card">
+            <div class="car-header">
+
+                <div class="car-name">Koenigsegg</div>
+                <div class="car-type">Sport</div>
+
+                <span class="heart liked"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 90L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Manual</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 2</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$99.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+
+                <div class="car-name">Nissan GT-R</div>
+                <div class="car-type">Sport</div>
+
+                <span class="heart"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 80L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Manual</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 2</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$80.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+
+                <div class="car-name">Rolls-Royce</div>
+                <div class="car-type">Sedan</div>
+
+                <span class="heart liked"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 70L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Auto</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 4</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$96.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+
+                <div class="car-name">Nissan GT-R</div>
+                <div class="car-type">Sport</div>
+
+                <span class="heart"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 80L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Manual</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 2</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$80.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="section-header">
+        <h3>Recommendation Car</h3>
+    </div>
+    <div class="cars-sect">
+
+        <div class="car-card">
+            <div class="car-header">
+                
+                    <div class="car-name">All New Rush</div>
+                    <div class="car-type">SUV</div>
+                
+                <span class="heart"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 70L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Manual</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 6</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$72.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+               
+                    <div class="car-name">CR-V</div>
+                    <div class="car-type">SUV</div>
+               
+                <span class="heart liked"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 80L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Auto</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 5</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$80.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+               
+                    <div class="car-name">All New Terios</div>
+                    <div class="car-type">SUV</div>
+               
+                <span class="heart"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 90L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Manual</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 6</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$74.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-header">
+               
+                    <div class="car-name">CR-V</div>
+                    <div class="car-type">SUV</div>
+               
+                <span class="heart liked"><i class="fa-solid fa-heart"></i></span>
+            </div>
+
+            <div class="car-emoji"><img src="carr.png" alt=""></div>
+
+            <div class="car-icons">
+                <span class="icons"><i class="fa-solid fa-gas-pump"></i> 80L</span>
+                <span class="icons"><i class="fa-regular fa-circle-stop"></i> Auto</span>
+                <span class="icons"><i class="fa-solid fa-people-group"></i> 5</span>
+            </div>
+            <div class="car-footer">
+                <div class="price">$80.00<span>/day</span></div>
+                <button class="rent-now">Rent Now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="show-more">
+        <button class="show-more-btn">Show more car</button>
+    </div>
+
+
+    <footer>
+        <section class="fifotter">
+            <div class="topfotter">
+                <div class="rights">
+                    <div class="logo">MORENT</div>
+                    <p class="pfotter">our vision is to provide convinience and help increase your sales bussiness
+                    </p>
+                </div>
+                <div class="column">
+
+                    <a class="bold">About</a>
+                    <a>how it works</a>
+                    <a>featured</a>
+                    <a>partnership</a>
+                    <a>business relation</a>
+                </div>
+
+                <div class="column">
+
+                    <a class="bold">community</a>
+                    <a>events</a>
+                    <a>blog</a>
+                    <a>podcast</a>
+                    <a>invite a friend </a>
+                </div>
+
+                <div class="column">
+                    <a class="bold">socials</la>
+                        <a>discord</a>
+                        <a>instagram</a>
+                        <a>twitter</a>
+                        <a>facebook</a>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <div class="secfotter">
+            <p class="secfotter p">2022 MORENT. All rights reserved</p>
+            <div class="secfotter a">
+                <a>Privacy & Policy</a>
+                <a>Terms & Condition</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
